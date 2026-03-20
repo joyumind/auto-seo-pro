@@ -1,0 +1,3 @@
+.autoseo-progress-wrapper { margin-top: 1rem; }
+#autoseo_progress { border: 1px solid #ddd; padding: 10px; background: #fff; }
+#autoseo_progress_bar { width: 0%; transition: width 0.25s ease-in-out; }
